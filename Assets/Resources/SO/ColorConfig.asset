@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff7a2f5c0cc734a7580aca091f0e247e, type: 3}
+  m_Name: ColorConfig
+  m_EditorClassIdentifier: 
+  colorConfigs:
+  - colorId: 1
+    material: {fileID: 2100000, guid: 464105c491ec0e644a797d2145a1fafe, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: d8f79081b3f1ccd4c99cb3bff12609a2, type: 2}
+  - colorId: 2
+    material: {fileID: 2100000, guid: 0ce14c0606c7d70479d93055e129b675, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: 4faa402b6a5f6e34598312fe7d0f5a71, type: 2}
+  - colorId: 3
+    material: {fileID: 2100000, guid: 078ae10b5cc16c745834b7298cf8beda, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: a74c7f073ff66fb43ae8e68d446b19e2, type: 2}
+  - colorId: 4
+    material: {fileID: 2100000, guid: 22986a06bc50dc94db33f57a745cf3b3, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: 4102d03904f48e841884d1f0869db577, type: 2}
+  - colorId: 5
+    material: {fileID: 2100000, guid: a47052167d417b548b34ac540bd9f57f, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: fa3d12a3d0ac80449b4ce391ba24a603, type: 2}
+  - colorId: 6
+    material: {fileID: 2100000, guid: d27b559076457cd4299fced8a9089ea8, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: 584c75b74b58b9d42b3c4a4992fc65aa, type: 2}
+  - colorId: 7
+    material: {fileID: 2100000, guid: 2192236103c32a74d83eed26246953a1, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: cf7ba7c8b48c0d345a2c6554418c6834, type: 2}
+  - colorId: 8
+    material: {fileID: 2100000, guid: 939b0d7041fe67c49a26f1cafad76eac, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: d492f7fe40ef7cd418ec39e76d4bc766, type: 2}
+  - colorId: 9
+    material: {fileID: 2100000, guid: fff05dd519d2003499d6585fce7bdedb, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: 7d10b76662562bb43ba010d06732c2e9, type: 2}
+  - colorId: 10
+    material: {fileID: 2100000, guid: b6dfda827f5fdcd40979727c9a642cb7, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: b10d1ee52d1757244b24b6d88d8f8320, type: 2}
+  - colorId: 11
+    material: {fileID: 2100000, guid: 8da7cca6c0d95e440aae9ba4ae639c3e, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: 6ccc6c4a74e640d43a22bf202fe563c9, type: 2}
+  - colorId: 12
+    material: {fileID: 2100000, guid: 1c62afb9185c0cf4aa44601a0fe4218f, type: 2}
+    shadowMaterial: {fileID: 2100000, guid: 6ccc6c4a74e640d43a22bf202fe563c9, type: 2}

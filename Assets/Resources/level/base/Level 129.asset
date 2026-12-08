@@ -1,0 +1,575 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbc7cb1e65bd737b87ef545df121525a, type: 3}
+  m_Name: Level 129
+  m_EditorClassIdentifier:
+  limitTime: 135
+  map2D:
+    gridSize: {x: 3, y: 3}
+    cellSize: {x: 0, y: 0}
+    cells:
+    - row: 000000000000000000000000
+    - row: 000000000000000000000000
+    - row: 000000000000000000000000
+  map:
+    arrays:
+    - ints: ffffffffffffffffffffffff01000000ffffffff02000000ffffffff03000000ffffffffffffffff
+    - ints: ffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffff
+    - ints: 040000000000000000000000000000000000000000000000000000000000000000000000ffffffff
+    - ints: ffffffff000000000000000000000000000000000000000000000000000000000000000005000000
+    - ints: ffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffff
+    - ints: ffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffffffffffffffff
+    - ints: 06000000000000000000000000000000000000000000000000000000000000000000000007000000
+    - ints: ffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffffffffffffffff
+    - ints: ffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffff
+    - ints: 080000000000000000000000000000000000000000000000000000000000000000000000ffffffff
+    - ints: ffffffff000000000000000000000000000000000000000000000000000000000000000009000000
+    - ints: ffffffffffffffffffffffff0a000000ffffffff0b000000ffffffffffffffffffffffffffffffff
+  colorBlockGroups:
+  - name: 0
+    colorBlockRotate: 0
+    colorId: 10
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 3
+    colorBlockRotate: 3
+    colorId: 5
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 3
+    colorBlockRotate: 0
+    colorId: 3
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 0
+    colorBlockRotate: 0
+    colorId: 4
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 0
+    colorId: 6
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 0
+    colorId: 4
+    colorBlockObject:
+      moveType: 1
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 0
+    colorId: 1
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 0
+    colorId: 9
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 3
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 0
+    colorBlockRotate: 0
+    colorId: 5
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 0
+    colorBlockRotate: 0
+    colorId: 3
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 0
+    colorId: 5
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 4
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 0
+    colorId: 1
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 1
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 0
+    colorBlockRotate: 0
+    colorId: 10
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 6
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 4
+    colorBlockRotate: 0
+    colorId: 6
+    colorBlockObject:
+      moveType: 2
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 0
+    colorBlockRotate: 0
+    colorId: 6
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 5
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 0
+    colorId: 9
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 1
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 0
+    colorId: 4
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 2
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 0
+    colorId: 11
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 1
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 3
+    colorBlockRotate: 1
+    colorId: 9
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds: 010000000200000003000000
+        startType: 0
+      screw: 0
+  - name: 3
+    colorBlockRotate: 2
+    colorId: 1
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds: 050000000600000004000000
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 1
+    colorId: 10
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 0
+    colorBlockRotate: 0
+    colorId: 2
+    colorBlockObject:
+      moveType: 1
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 0
+    colorBlockRotate: 0
+    colorId: 10
+    colorBlockObject:
+      moveType: 1
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 1
+    colorBlockRotate: 1
+    colorId: 2
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  colorGates:
+  - name: 1
+    colorId: 1
+    colorBlockRotate: 2
+    gateBlockObject:
+      star: 1
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 1
+    colorId: 6
+    colorBlockRotate: 2
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 1
+    colorId: 9
+    colorBlockRotate: 2
+    gateBlockObject:
+      star: 1
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 1
+    colorId: 4
+    colorBlockRotate: 3
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 1
+    colorId: 11
+    colorBlockRotate: 1
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 0
+    colorId: 1
+    colorBlockRotate: 3
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 0
+    colorId: 9
+    colorBlockRotate: 1
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 1
+    colorId: 2
+    colorBlockRotate: 3
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 1
+    colorId: 10
+    colorBlockRotate: 1
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 1
+    colorId: 5
+    colorBlockRotate: 0
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 1
+    colorId: 3
+    colorBlockRotate: 0
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  objectMap2D:
+    gridSize: {x: 3, y: 3}
+    cellSize: {x: 0, y: 0}
+    cells:
+    - row: 000000000000000000000000
+    - row: 000000000000000000000000
+    - row: 000000000000000000000000
+  objectMap:
+    arrays:
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000100000002000000000000000000000003000000040000000000000000000000
+    - ints: 00000000050000000000000000000000060000000000000000000000070000000000000000000000
+    - ints: 0000000008000000000000000900000000000000000000000a0000000b0000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 000000000c000000000000000d000000000000000e0000000f000000100000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000110000000000000000000000000000000000000000000000120000000000000000000000
+    - ints: 00000000000000000000000000000000130000001400000000000000000000000000000000000000
+    - ints: 00000000150000000000000016000000000000000000000017000000000000001800000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+  colorFullPathMap:
+    arrays:
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+  blockPairs:
+  - id1: 4
+    id2: 0
+    moreIds:
+  - id1: 6
+    id2: 3
+    moreIds:
+  woodBlockArray: []

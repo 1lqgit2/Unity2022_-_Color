@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5622303e8ecfe4029b5698113fd52a65, type: 3}
+  m_Name: BrickConfig
+  m_EditorClassIdentifier: 
+  brickConfigs:
+  - type: 0
+    prefab: {fileID: 1330048667719527, guid: 155dec063c39b3849a8e702320aaf552, type: 3}
+    transform:
+      rotation: {x: 0, y: 0, z: 0}
+      offset: {x: 0.5, y: -0.5, z: 0}
+  - type: 2
+    prefab: {fileID: 1396357468050735, guid: 0f850e59924df3140886e174c83b798b, type: 3}
+    transform:
+      rotation: {x: 0, y: 0, z: -90}
+      offset: {x: -0.5, y: -0.5, z: 0}
+  - type: 4
+    prefab: {fileID: 1132028371394455, guid: 243906e20883fdb4cbcb5e8a6767e42a, type: 3}
+    transform:
+      rotation: {x: 0, y: 0, z: -180}
+      offset: {x: -0.5, y: 0.5, z: 0}
+  - type: 6
+    prefab: {fileID: 1374027170926073, guid: 4b65ab456fdfa0c499cc254d72a4d1ad, type: 3}
+    transform:
+      rotation: {x: 0, y: 0, z: 90}
+      offset: {x: 0.5, y: 0.5, z: 0}
+  - type: 1
+    prefab: {fileID: 1648275840342493, guid: 66da2f2b6bc51664b87e3da79cf9d136, type: 3}
+    transform:
+      rotation: {x: 0, y: 0, z: 180}
+      offset: {x: 0, y: 0, z: 0}
+  - type: 3
+    prefab: {fileID: 1295555445443924, guid: f9d843631a31597468110589e7969c07, type: 3}
+    transform:
+      rotation: {x: 0, y: 0, z: -90}
+      offset: {x: -0.5, y: 0, z: 0}
+  - type: 5
+    prefab: {fileID: 1026376243563166, guid: 1abdaa726a30ebf488e4880e350e89e0, type: 3}
+    transform:
+      rotation: {x: 0, y: 0, z: 180}
+      offset: {x: 0, y: 0.5, z: 0}
+  - type: 7
+    prefab: {fileID: 1141752783322461, guid: 5fc73693ec060d5439b974064d5bd470, type: 3}
+    transform:
+      rotation: {x: 0, y: 0, z: 90}
+      offset: {x: 0.5, y: 0, z: 0}

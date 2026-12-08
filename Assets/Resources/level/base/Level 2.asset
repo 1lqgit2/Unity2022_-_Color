@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbc7cb1e65bd737b87ef545df121525a, type: 3}
+  m_Name: Level 2
+  m_EditorClassIdentifier:
+  limitTime: 300
+  map2D:
+    gridSize: {x: 3, y: 3}
+    cellSize: {x: 32, y: 16}
+    cells:
+    - row: 000000000000000000000000
+    - row: 000000000000000000000000
+    - row: 000000000000000000000000
+  map:
+    arrays:
+    - ints: ffffffffffffffffffffffffffffffffffffffff01000000ffffffff
+    - ints: ffffffff0000000000000000000000000000000000000000ffffffff
+    - ints: ffffffff0000000000000000000000000000000000000000ffffffff
+    - ints: ffffffff0000000000000000000000000000000000000000ffffffff
+    - ints: ffffffff0000000000000000000000000000000000000000ffffffff
+    - ints: ffffffff0000000000000000000000000000000000000000ffffffff
+    - ints: ffffffff0000000000000000000000000000000000000000ffffffff
+    - ints: ffffffff02000000ffffffffffffffffffffffffffffffffffffffff
+  colorBlockGroups:
+  - name: 4
+    colorBlockRotate: 2
+    colorId: 3
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  - name: 4
+    colorBlockRotate: 2
+    colorId: 5
+    colorBlockObject:
+      moveType: 0
+      layerColorId: 0
+      iceBlockRequire: 0
+      star: 0
+      chain: 0
+      key: 0
+      bombLimitTime: 0
+      scissorColorId: 0
+      ropeBlockObject:
+        colorIds:
+        startType: 0
+      screw: 0
+  colorGates:
+  - name: 1
+    colorId: 3
+    colorBlockRotate: 2
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  - name: 1
+    colorId: 5
+    colorBlockRotate: 0
+    gateBlockObject:
+      star: 0
+      door: 0
+      initOpenDoor: 0
+      iceBlockRequire: 0
+      movingDoorDirection: 0
+      moreColorIds:
+  objectMap2D:
+    gridSize: {x: 3, y: 3}
+    cellSize: {x: 32, y: 16}
+    cells:
+    - row: 000000000000000000000000
+    - row: 000000000000000000000000
+    - row: 000000000000000000000000
+  objectMap:
+    arrays:
+    - ints: 00000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000100000000000000020000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000
+    - ints: 00000000000000000000000000000000000000000000000000000000
+  colorFullPathMap:
+    arrays: []
+  blockPairs: []
+  woodBlockArray: []
